@@ -4,12 +4,18 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Tchémini</title>
+    <title>Tchemini</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
+
 <body>
     <div id="container">
-        <h1>Clique Ici pour en découvrir plus ! </h1>
+        <h1 onclick="tuto( )">Clique Ici pour en découvrir plus ! </h1>
+        <p>Taille de la police : <span id="fontSizeDisplay">16</span>px</p>
     </div>
-</body>
+    <h1>Bravo d'être arrivé jusqu'ici ! Change la couleur pour avoir une surprise !</h1>
+    <span>Choix de la couleur : </span><input type="color" id="colorPicker" value="#0000ff" onchange="changeColor()">
+    <span id="colorDisplay">#0000ff</span>
+
 </html>
